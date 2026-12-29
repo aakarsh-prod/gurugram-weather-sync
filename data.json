@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T02:03:15.785Z",
+  "generatedAt": "2026-12-29T09:50:42.200Z",
   "historyStart": "2026-09-04T14:22:11.943638Z",
   "weekday": "Tuesday",
   "stations": [
@@ -12,14 +12,14 @@
         "return-subhash",
         "return-ext"
       ],
-      "temperature": 10.69,
-      "humidity": 78.98,
-      "wind_speed": 5.867999999999999,
+      "temperature": 17.68,
+      "humidity": 45.31,
+      "wind_speed": 2.3400000000000003,
       "wind_dir": "E",
       "rain_intensity": 0,
       "rain_accumulation": 0,
-      "pm10": 170,
-      "pm25": 109,
+      "pm10": 79,
+      "pm25": 50,
       "status": "ok"
     },
     {
@@ -30,9 +30,9 @@
         "forward",
         "return-subhash"
       ],
-      "temperature": 10.46,
-      "humidity": 80.93,
-      "wind_speed": 10.944,
+      "temperature": 17.44,
+      "humidity": 43.15,
+      "wind_speed": 12.528,
       "wind_dir": "W",
       "rain_intensity": 0,
       "rain_accumulation": 0,
@@ -49,10 +49,10 @@
         "return-subhash",
         "return-ext"
       ],
-      "temperature": 10.58,
-      "humidity": 82.26,
-      "wind_speed": 2.556,
-      "wind_dir": "E",
+      "temperature": 16.76,
+      "humidity": 50.23,
+      "wind_speed": 5.867999999999999,
+      "wind_dir": "NE",
       "rain_intensity": 0,
       "rain_accumulation": 0,
       "pm10": null,
@@ -67,10 +67,10 @@
         "forward",
         "return-ext"
       ],
-      "temperature": 11.38,
-      "humidity": 76.57,
-      "wind_speed": 3.744,
-      "wind_dir": "E",
+      "temperature": 19.75,
+      "humidity": 41.68,
+      "wind_speed": 2.52,
+      "wind_dir": "ENE",
       "rain_intensity": 0,
       "rain_accumulation": 0,
       "pm10": null,
@@ -84,10 +84,10 @@
       "routes": [
         "return-ext"
       ],
-      "temperature": 10.48,
-      "humidity": 79.24,
-      "wind_speed": 4.644,
-      "wind_dir": "SSW",
+      "temperature": 18.36,
+      "humidity": 44.59,
+      "wind_speed": 10.44,
+      "wind_dir": "W",
       "rain_intensity": 0,
       "rain_accumulation": 0,
       "pm10": null,
@@ -102,10 +102,10 @@
         "forward",
         "return-ext"
       ],
-      "temperature": 10.58,
-      "humidity": 82.26,
-      "wind_speed": 2.556,
-      "wind_dir": "E",
+      "temperature": 16.76,
+      "humidity": 50.23,
+      "wind_speed": 5.867999999999999,
+      "wind_dir": "NE",
       "rain_intensity": 0,
       "rain_accumulation": 0,
       "pm10": null,
@@ -117,25 +117,25 @@
       "name": "Sector 15, Gurugram",
       "tag": "Part II",
       "routes": [],
-      "temperature": null,
-      "humidity": null,
-      "wind_speed": null,
-      "wind_dir": null,
-      "rain_intensity": null,
-      "rain_accumulation": null,
+      "temperature": 17.25,
+      "humidity": 54.31,
+      "wind_speed": 11.376000000000001,
+      "wind_dir": "SE",
+      "rain_intensity": 0,
+      "rain_accumulation": 0,
       "pm10": null,
       "pm25": null,
-      "status": "offline"
+      "status": "ok"
     },
     {
       "id": "sector-52",
       "name": "Sector 52, Gurugram",
       "tag": "Nirvana Country",
       "routes": [],
-      "temperature": 10.55,
-      "humidity": 82.71,
-      "wind_speed": 2.232,
-      "wind_dir": "WNW",
+      "temperature": 17.51,
+      "humidity": 46.16,
+      "wind_speed": 10.116,
+      "wind_dir": "W",
       "rain_intensity": 0,
       "rain_accumulation": 0,
       "pm10": null,
@@ -147,10 +147,10 @@
       "name": "Sector 10, Gurugram",
       "tag": "Old Gurugram",
       "routes": [],
-      "temperature": 9.39,
-      "humidity": 83.03,
-      "wind_speed": 1.044,
-      "wind_dir": "WSW",
+      "temperature": 18.39,
+      "humidity": 46.21,
+      "wind_speed": 3.2760000000000002,
+      "wind_dir": "WNW",
       "rain_intensity": 0,
       "rain_accumulation": 0,
       "pm10": null,
@@ -177,10 +177,10 @@
       "name": "Sector 47, Gurugram",
       "tag": "Sohna Road",
       "routes": [],
-      "temperature": 10.29,
-      "humidity": 85.69,
-      "wind_speed": 1.8,
-      "wind_dir": "E",
+      "temperature": 16.81,
+      "humidity": 49.86,
+      "wind_speed": 0.324,
+      "wind_dir": "N",
       "rain_intensity": 0,
       "rain_accumulation": 0,
       "pm10": null,
@@ -192,55 +192,55 @@
     "lat": 28.4595,
     "lon": 77.0266,
     "current": {
-      "time": "2026-12-29T07:30",
-      "temp": 8.6,
-      "humidity": 91,
+      "time": "2026-12-29T15:15",
+      "temp": 16.1,
+      "humidity": 44,
       "precip": 0,
-      "pressure": 1022.6,
-      "wind_speed": 12.4,
-      "wind_dir": 313,
+      "pressure": 1022.2,
+      "wind_speed": 13.8,
+      "wind_dir": 327,
       "code": 0
     },
     "hourly": [
       {
-        "t": "07:00",
-        "temp": 8.6,
-        "pop": 0,
-        "code": 0
-      },
-      {
-        "t": "08:00",
-        "temp": 9.4,
-        "pop": 0,
-        "code": 0
-      },
-      {
-        "t": "09:00",
-        "temp": 10.8,
-        "pop": 0,
-        "code": 0
-      },
-      {
-        "t": "10:00",
-        "temp": 12.5,
-        "pop": 0,
-        "code": 0
-      },
-      {
-        "t": "11:00",
-        "temp": 14.2,
-        "pop": 0,
-        "code": 0
-      },
-      {
-        "t": "12:00",
-        "temp": 15.3,
-        "pop": 0,
-        "code": 0
-      },
-      {
-        "t": "13:00",
+        "t": "15:00",
         "temp": 16,
+        "pop": 0,
+        "code": 0
+      },
+      {
+        "t": "16:00",
+        "temp": 15,
+        "pop": 0,
+        "code": 0
+      },
+      {
+        "t": "17:00",
+        "temp": 13,
+        "pop": 0,
+        "code": 0
+      },
+      {
+        "t": "18:00",
+        "temp": 11.5,
+        "pop": 0,
+        "code": 0
+      },
+      {
+        "t": "19:00",
+        "temp": 10.7,
+        "pop": 0,
+        "code": 0
+      },
+      {
+        "t": "20:00",
+        "temp": 9.9,
+        "pop": 0,
+        "code": 0
+      },
+      {
+        "t": "21:00",
+        "temp": 9.2,
         "pop": 0,
         "code": 0
       }
@@ -250,16 +250,16 @@
         "date": "2026-12-29",
         "label": "Today",
         "code": 3,
-        "tmax": 16.2,
-        "tmin": 7.7,
+        "tmax": 16.4,
+        "tmin": 7.6,
         "precip_sum": 0,
-        "pop_max": 4
+        "pop_max": 18
       },
       {
         "date": "2026-12-30",
         "label": "Tomorrow",
         "code": 3,
-        "tmax": 16.3,
+        "tmax": 16.2,
         "tmin": 5,
         "precip_sum": 0,
         "pop_max": 0
@@ -268,8 +268,8 @@
         "date": "2026-12-31",
         "label": "Thu",
         "code": 3,
-        "tmax": 17.4,
-        "tmin": 6.3,
+        "tmax": 17.2,
+        "tmin": 6.5,
         "precip_sum": 0,
         "pop_max": 0
       }
@@ -294,8 +294,8 @@
         "since": "2026-12-12T03:34:27.794Z"
       },
       "humidity": {
-        "state": "very-humid",
-        "since": "2026-12-28T18:29:09.721Z"
+        "state": "normal",
+        "since": "2026-12-29T09:50:41.243Z"
       }
     },
     "stations": {
@@ -317,8 +317,8 @@
           "since": "2026-12-25T14:59:10.312Z"
         },
         "humidity": {
-          "state": "humid",
-          "since": "2026-12-28T07:41:08.983Z"
+          "state": "normal",
+          "since": "2026-12-29T09:50:41.243Z"
         }
       },
       "sector-43": {
@@ -339,8 +339,8 @@
           "since": "2026-12-25T14:59:10.312Z"
         },
         "humidity": {
-          "state": "very-humid",
-          "since": "2026-12-29T02:03:15.130Z"
+          "state": "normal",
+          "since": "2026-12-29T09:50:41.243Z"
         }
       },
       "sector-48": {
@@ -361,8 +361,8 @@
           "since": "2026-12-25T14:59:10.312Z"
         },
         "humidity": {
-          "state": "very-humid",
-          "since": "2026-12-29T02:03:15.130Z"
+          "state": "normal",
+          "since": "2026-12-29T09:50:41.243Z"
         }
       },
       "sector-49": {
@@ -383,8 +383,8 @@
           "since": "2026-12-25T14:59:10.312Z"
         },
         "humidity": {
-          "state": "humid",
-          "since": "2026-12-28T18:29:09.721Z"
+          "state": "normal",
+          "since": "2026-12-29T09:50:41.243Z"
         }
       },
       "sector-54": {
@@ -405,8 +405,8 @@
           "since": "2026-12-25T14:59:10.312Z"
         },
         "humidity": {
-          "state": "humid",
-          "since": "2026-12-28T07:41:08.983Z"
+          "state": "normal",
+          "since": "2026-12-29T09:50:41.243Z"
         }
       },
       "sector-50": {
@@ -427,8 +427,8 @@
           "since": "2026-12-25T14:59:10.312Z"
         },
         "humidity": {
-          "state": "very-humid",
-          "since": "2026-12-29T02:03:15.130Z"
+          "state": "normal",
+          "since": "2026-12-29T09:50:41.243Z"
         }
       },
       "sector-15": {
@@ -449,8 +449,8 @@
           "since": "2026-12-26T13:36:43.141Z"
         },
         "humidity": {
-          "state": "humid",
-          "since": "2026-12-28T07:41:08.983Z"
+          "state": "normal",
+          "since": "2026-12-29T09:50:41.243Z"
         }
       },
       "sector-52": {
@@ -471,8 +471,8 @@
           "since": "2026-12-25T14:59:10.312Z"
         },
         "humidity": {
-          "state": "very-humid",
-          "since": "2026-12-29T02:03:15.130Z"
+          "state": "normal",
+          "since": "2026-12-29T09:50:41.243Z"
         }
       },
       "sector-10": {
@@ -493,8 +493,8 @@
           "since": "2026-12-26T13:36:43.141Z"
         },
         "humidity": {
-          "state": "very-humid",
-          "since": "2026-12-29T02:03:15.130Z"
+          "state": "normal",
+          "since": "2026-12-29T09:50:41.243Z"
         }
       },
       "sector-51": {
@@ -525,30 +525,30 @@
           "since": "2026-12-25T14:59:10.312Z"
         },
         "humidity": {
-          "state": "very-humid",
-          "since": "2026-12-29T02:03:15.130Z"
+          "state": "normal",
+          "since": "2026-12-29T09:50:41.243Z"
         }
       }
     }
   },
   "traffic": {
     "forward": {
-      "duration_s": 2987,
+      "duration_s": 3088,
       "static_duration_s": 2830,
       "distance_m": 12611,
-      "updated_at": "2026-12-28T13:11:09+05:30"
+      "updated_at": "2026-12-29T15:20:42+05:30"
     },
     "return-subhash": {
-      "duration_s": 2567,
-      "static_duration_s": 2545,
-      "distance_m": 17315,
-      "updated_at": "2026-12-28T13:11:09+05:30"
+      "duration_s": 2795,
+      "static_duration_s": 2548,
+      "distance_m": 14109,
+      "updated_at": "2026-12-29T15:20:42+05:30"
     },
     "return-ext": {
-      "duration_s": 3559,
+      "duration_s": 3775,
       "static_duration_s": 3375,
       "distance_m": 19527,
-      "updated_at": "2026-12-28T13:11:09+05:30"
+      "updated_at": "2026-12-29T15:20:42+05:30"
     }
   },
   "departurePlanToday": {
@@ -615,11 +615,11 @@
   },
   "gmapsUsage": {
     "month": "2026-12",
-    "calls": 91,
+    "calls": 94,
     "budget": 4500
   },
   "tomorrowRadar": {
-    "time": "2026-12-29T02:03:15.130Z",
+    "time": "2026-12-29T09:50:41.243Z",
     "zoom": 6,
     "tiles": [
       {
